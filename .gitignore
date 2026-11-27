@@ -33,5 +33,6 @@ build/
 
 application.properties
  docker-compose.yml
-config.bat
 node_modules
+.vscode/
+.env
